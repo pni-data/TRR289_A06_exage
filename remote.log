@@ -1,0 +1,1 @@
+e6b293f9-fd60-4b49-ac25-a16fcda20ab6 autoenable=true bucket=948a34a5-caec-415e-93bc-9cd7462596eb chunk=50mb datacenter=US encryption=none host=global.datastorage.nrw name=coscine-rds-s3 port=443 signature=v4 storageclass=STANDARD type=S3 timestamp=1777544810s
